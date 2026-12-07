@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in SkullPad doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time! Right-click the SkullPad tray icon → **Save a report**: a zip appears on your Desktop. Personal details are removed from it.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: controller
+    attributes:
+      label: Controller
+      description: Which controller, and how is it connected (USB, Bluetooth, adapter)?
+      placeholder: e.g. DualSense over Bluetooth
+    validations:
+      required: true
+  - type: input
+    id: skullpad-version
+    attributes:
+      label: SkullPad version
+      description: Settings → About.
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      placeholder: e.g. Windows 11 24H2
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: Drag the zip from your Desktop here. Screenshots help too.

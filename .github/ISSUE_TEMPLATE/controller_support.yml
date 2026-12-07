@@ -1,0 +1,31 @@
+name: Controller support
+description: A controller doesn't show up in SkullPad, or doesn't work as it should.
+body:
+  - type: input
+    id: controller
+    attributes:
+      label: Controller
+      description: Brand and model, and how it's connected (USB, Bluetooth, adapter).
+      placeholder: e.g. 8BitDo Ultimate 2 over USB
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happens?
+      description: Doesn't show up? Wrong buttons? Something else?
+    validations:
+      required: true
+  - type: input
+    id: skullpad-version
+    attributes:
+      label: SkullPad version
+      description: Settings → About.
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: Connect the controller, then right-click the SkullPad tray icon → Save a report, and drag the zip from your Desktop here.

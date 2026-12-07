@@ -1,0 +1,11 @@
+name: Idea
+description: Something you'd like SkullPad to do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like, and in which game or situation would it help?
+    validations:
+      required: true
